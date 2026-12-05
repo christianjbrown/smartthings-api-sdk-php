@@ -6,6 +6,13 @@ All notable changes to this package are recorded here. The format follows
 
 ## [Unreleased]
 
+## [3.0.2] - 2026-12-05
+
+### Changed
+
+- `guzzlehttp/guzzle` is now `^7.15 || ^8.0`, so the package installs with Guzzle 8 and still installs next to libraries that require Guzzle 7.
+- `christianjbrown/api-client` is now `^3.1`, the first release that supports Guzzle 8.
+
 ## [3.0.1] - 2026-10-01
 
 ### Changed
@@ -140,7 +147,8 @@ First stable release.
 - An optional `ApiHostInterface` argument on `SmartThings` to point requests at another host.
 - A single exception hierarchy, so callers do not depend on the underlying HTTP client.
 
-[Unreleased]: https://github.com/christianjbrown/smartthings-api-sdk-php/compare/v3.0.1...HEAD
+[Unreleased]: https://github.com/christianjbrown/smartthings-api-sdk-php/compare/v3.0.2...HEAD
+[3.0.2]: https://github.com/christianjbrown/smartthings-api-sdk-php/compare/v3.0.1...v3.0.2
 [3.0.1]: https://github.com/christianjbrown/smartthings-api-sdk-php/compare/v3.0.0...v3.0.1
 [3.0.0]: https://github.com/christianjbrown/smartthings-api-sdk-php/compare/v2.0.1...v3.0.0
 [2.0.1]: https://github.com/christianjbrown/smartthings-api-sdk-php/compare/v1.2.0...v2.0.1
